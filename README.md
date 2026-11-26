@@ -437,7 +437,7 @@ Potential extensions to this project include:
 RTL Design | Digital Design | VLSI Engineering
 
 - GitHub: [@santhoshkumar-1412](https://github.com/santhoshkumar-1412) 
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/your-profile)
+- LinkedIn: [santhosh-kumar-n-a](https://linkedin.com/in/santhosh-kumar-n-a-26b72532b)
 
 ---
 
